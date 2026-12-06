@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F5F5F5"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tytul"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sortowanie liczb"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#1A237E"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:id="@+id/komunikat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Podaj 10 liczb całkowitych"
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etLiczby"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="np. 5, 12, 3, 8, 20, 1, 15, 7, 9, 2"
+            android:inputType="textMultiLine"
+            android:minLines="2"
+            android:gravity="top|start"
+            android:padding="12dp"
+            android:background="#FFFFFF"
+            android:textColor="#000000"
+            android:textColorHint="#757575"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="24dp">
+
+            <Button
+                android:id="@+id/btnSortuj"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Sortuj"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:id="@+id/btnWyczysc"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Wyczyść"
+                android:layout_marginStart="8dp" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="#9E9E9E"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/wynik"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"
+            android:padding="12dp"
+            android:background="#E8F5E9"
+            android:minHeight="60dp" />
+
+        <TextView
+            android:id="@+id/blad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="16sp"
+            android:textColor="#C62828"
+            android:layout_marginTop="12dp" />
+
+    </LinearLayout>
+</ScrollView>
